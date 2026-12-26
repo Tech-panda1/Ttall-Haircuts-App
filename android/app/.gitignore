@@ -1,0 +1,18 @@
+/build/*
+!/build/.npmkeep
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Android signing keys and credentials
+*.jks
+*.keystore
+keystore.properties
+key.properties
+
+# Android release builds
+android/app/release/
+android/app/build/
+android/build/
