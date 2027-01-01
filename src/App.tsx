@@ -666,7 +666,7 @@ if (page === 'dashboard') {
           )}
 
           <p className="copyright">
-            © 2026 T-Tall Haircuts. All rights reserved.
+            © 2027 T-Tall Haircuts. All rights reserved.
           </p>
         </div>
       </section>
